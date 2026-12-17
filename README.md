@@ -3,8 +3,6 @@
 # Fiber Laser Marker
 
 **A mobile, enclosed fiber laser marking station: designed end to end in SolidWorks.**
-
-![Fiber Laser Marker, front three-quarter view](images/01-hero-front-view.jpg).
 <img width="2400" height="1350" alt="01-hero-front-view" src="https://github.com/user-attachments/assets/da2e8061-374f-4dd7-9d5a-b2df06c6aad0" />
 
 
@@ -23,7 +21,7 @@ I designed the whole machine myself, from concept and styling through the sheet-
 
 ## Orbit
 
-![360 degree orbit preview](media/orbit-preview.gif)
+<img width="320" height="320" alt="orbit-preview" src="https://github.com/user-attachments/assets/3bf155fb-7862-439f-b7f3-a83f983fd4a3" />
 
 <!-- Full-quality video: edit this README on github.com, drag "video orbit b" (.mp4) into the editor,
      and GitHub will insert a link here that plays inline. Put it on its own line below this comment. -->
@@ -34,7 +32,8 @@ I designed the whole machine myself, from concept and styling through the sheet-
 
 ### 1. The machine at a glance
 
-![Front cabinet and operator console](images/02-front-cabinet-and-console.jpg)
+![Front cabinet and operator console](<img width="2400" height="1350" alt="02-front-cabinet-and-console" src="https://github.com/user-attachments/assets/fe271c63-7105-4143-8dcf-99ccc18eee11" />
+)
 
 The front of the cabinet is the face of the product: a soft-cornered white body, a tinted front door panel carrying the **SIMPLEX / FIBER MARKER** branding, and a raised hood across the top that gives the cabinet its recognisable profile. Louvered vents on the side panel let the internal electronics breathe.
 
@@ -42,19 +41,22 @@ On the work surface sit the **marking table**, with a regular hole grid for fixt
 
 ### 2. Front elevation
 
-![Front elevation](images/03-front-elevation.jpg)
+![Front elevation](<img width="1092" height="1461" alt="03-front-elevation" src="https://github.com/user-attachments/assets/60b037b9-fbd9-471e-9f4e-e2631e67fc62" />
+)
 
 A straight-on view of the proportions. The column and scan head sit behind the cabinet's top edge, so the front stays clean, and the monitor swings out to the side on its own arm.
 
 ### 3. Z-axis column, scan head and monitor arm
 
-![Rear three-quarter view from above](images/05-rear-three-quarter-top.jpg)
+![Rear three-quarter view from above](<img width="2077" height="1899" alt="04-rear-service-door" src="https://github.com/user-attachments/assets/e2c04832-4b85-4eb9-9f52-24a3926a893b" />
+)
 
 The marking head is carried on a horizontal arm that rides on a **vertical aluminium column**. A **handwheel with a lever at the top of the column** raises and lowers the head, so the operator can set the focal height for different part thicknesses. The **monitor** is mounted on an articulated VESA arm attached to the same column, so it can be pulled to wherever the operator stands. The control panel (E-stop and push buttons) is visible at the left of the table in this view.
 
 ### 4. Rear service access
 
-![Rear view with service door](images/04-rear-service-door.jpg)
+![Rear view with service door](<img width="2340" height="1908" alt="05-rear-three-quarter-top" src="https://github.com/user-attachments/assets/3d76c55f-7e55-4f7f-8cb1-75f5d1f6f38a" />
+)
 
 The back of the cabinet is the service side:
 
@@ -65,7 +67,8 @@ The back of the cabinet is the service side:
 
 ### 5. Underside and mobility
 
-![Underside showing the four swivel casters](images/06-underside-casters.jpg)
+![Underside showing the four swivel casters](<img width="1226" height="1651" alt="06-underside-casters" src="https://github.com/user-attachments/assets/bd515ca7-a818-4a01-bd29-9f8498a3541d" />
+)
 
 The cabinet rolls on **four swivel casters**, so the marker can be moved around a workshop and locked in position where it's used.
 
