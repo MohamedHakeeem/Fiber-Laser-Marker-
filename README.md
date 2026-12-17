@@ -5,8 +5,8 @@
 **A mobile fiber laser marking station whose enclosure is built almost entirely from sheet metal. I designed it from concept to BOM in SolidWorks.**
 
 ![Fiber Laser Marker, front three-quarter view]
-(<img width="2400" height="1350" alt="01-hero-front-view" src="https://github.com/user-attachments/assets/70d52e69-e08e-40aa-b323-d78fa0fe93d1" />
-)
+<img width="2400" height="1350" alt="01-hero-front-view" src="https://github.com/user-attachments/assets/70d52e69-e08e-40aa-b323-d78fa0fe93d1" />
+
 
 `SolidWorks` · `Sheet-metal design` · `Design for manufacture` · `SolidWorks Visualize`
 
