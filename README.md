@@ -42,21 +42,24 @@ On the work surface sit the **marking table**, with a regular hole grid for fixt
 
 ### 2. Front elevation
 
-![Front elevation](<img width="1092" height="1461" alt="03-front-elevation" src="https://github.com/user-attachments/assets/60b037b9-fbd9-471e-9f4e-e2631e67fc62" />
+![Front elevation]
+(<img width="1092" height="1461" alt="03-front-elevation" src="https://github.com/user-attachments/assets/60b037b9-fbd9-471e-9f4e-e2631e67fc62" />
 )
 
 A straight-on view of the proportions. The column and scan head sit behind the cabinet's top edge, so the front stays clean, and the monitor swings out to the side on its own arm.
 
 ### 3. Z-axis column, scan head and monitor arm
 
-![Rear three-quarter view from above](<img width="2077" height="1899" alt="04-rear-service-door" src="https://github.com/user-attachments/assets/e2c04832-4b85-4eb9-9f52-24a3926a893b" />
+![Rear three-quarter view from above]
+(<img width="2077" height="1899" alt="04-rear-service-door" src="https://github.com/user-attachments/assets/e2c04832-4b85-4eb9-9f52-24a3926a893b" />
 )
 
 The marking head is carried on a horizontal arm that rides on a **vertical aluminium column**. A **handwheel with a lever at the top of the column** raises and lowers the head, so the operator can set the focal height for different part thicknesses. The **monitor** is mounted on an articulated VESA arm attached to the same column, so it can be pulled to wherever the operator stands. The control panel (E-stop and push buttons) is visible at the left of the table in this view.
 
 ### 4. Rear service access
 
-![Rear view with service door](<img width="2340" height="1908" alt="05-rear-three-quarter-top" src="https://github.com/user-attachments/assets/3d76c55f-7e55-4f7f-8cb1-75f5d1f6f38a" />
+![Rear view with service door]
+(<img width="2340" height="1908" alt="05-rear-three-quarter-top" src="https://github.com/user-attachments/assets/3d76c55f-7e55-4f7f-8cb1-75f5d1f6f38a" />
 )
 
 The back of the cabinet is the service side:
@@ -68,7 +71,8 @@ The back of the cabinet is the service side:
 
 ### 5. Underside and mobility
 
-![Underside showing the four swivel casters](<img width="1226" height="1651" alt="06-underside-casters" src="https://github.com/user-attachments/assets/bd515ca7-a818-4a01-bd29-9f8498a3541d" />
+![Underside showing the four swivel casters]
+(<img width="1226" height="1651" alt="06-underside-casters" src="https://github.com/user-attachments/assets/bd515ca7-a818-4a01-bd29-9f8498a3541d" />
 )
 
 The cabinet rolls on **four swivel casters**, so the marker can be moved around a workshop and locked in position where it's used.
