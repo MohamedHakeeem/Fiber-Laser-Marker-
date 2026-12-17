@@ -106,6 +106,8 @@ Sole designer: concept and industrial design, 3D modelling and sheet-metal detai
 ## Tools
 
 - **SolidWorks**: parts, assemblies, sheet-metal
+- **AutoCAD**: Preparing DXF files for a fiber laser CNC M/C, and Press Brake CNC M/C.
+- **ProNest**: For Nesting all DXF File.
 - **SolidWorks Visualize**: renders and orbit animation
 - **Excel**: BOM and bend counts from the DXFs
 
