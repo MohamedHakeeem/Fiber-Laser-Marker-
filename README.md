@@ -32,7 +32,8 @@ I designed the whole machine myself, from concept and styling through the sheet-
 
 ### 1. The machine at a glance
 
-![Front cabinet and operator console](<img width="2400" height="1350" alt="02-front-cabinet-and-console" src="https://github.com/user-attachments/assets/fe271c63-7105-4143-8dcf-99ccc18eee11" />
+![Front cabinet and operator console]
+(<img width="2400" height="1350" alt="02-front-cabinet-and-console" src="https://github.com/user-attachments/assets/fe271c63-7105-4143-8dcf-99ccc18eee11" />
 )
 
 The front of the cabinet is the face of the product: a soft-cornered white body, a tinted front door panel carrying the **SIMPLEX / FIBER MARKER** branding, and a raised hood across the top that gives the cabinet its recognisable profile. Louvered vents on the side panel let the internal electronics breathe.
