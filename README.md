@@ -85,20 +85,6 @@ The **rear door** is where the **electrical panel** is mounted. Because it faces
 
 The cabinet sits on **four swivel casters**, so the marker can be rolled to wherever it's needed.
 
----
-
-## Specifications
-
-| Item | Value |
-| --- | --- |
-| Machine type | Floor-standing fiber laser marker |
-| Construction | Sheet-metal enclosure (1.5 / 3 / 6 mm), with 8 mm acrylic parts |
-| Laser source | _fill in_ |
-| Laser power | _fill in_ |
-| Marking area | _fill in_ |
-| Overall size (W × D × H) | _fill in_ |
-| Weight | _fill in_ |
-
 ## My role
 
 Sole designer: concept and industrial design, 3D modelling and sheet-metal detailing in SolidWorks, renders in SolidWorks Visualize, and the manufacturing BOM built from the DXF files and nesting reports.
@@ -106,7 +92,7 @@ Sole designer: concept and industrial design, 3D modelling and sheet-metal detai
 ## Tools
 
 - **SolidWorks**: parts, assemblies, sheet-metal
-- **AutoCAD**: Preparing DXF files for a fiber laser CNC M/C, and Press Brake CNC M/C.
+- **AutoCAD**: Preparing DXF files for a fiber laser, and Press Brake CNC M/C.
 - **ProNest**: For Nesting all DXF File.
 - **SolidWorks Visualize**: renders and orbit animation
 - **Excel**: BOM and bend counts from the DXFs
