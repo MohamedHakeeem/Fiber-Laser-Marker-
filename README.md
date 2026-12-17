@@ -4,7 +4,10 @@
 
 **A mobile, enclosed fiber laser marking station: designed end to end in SolidWorks.**
 
-![Fiber Laser Marker, front three-quarter view](images/01-hero-front-view.jpg)
+![Fiber Laser Marker, front three-quarter view](images/01-hero-front-view.jpg).
+<img width="2400" height="1350" alt="01-hero-front-view" src="https://github.com/user-attachments/assets/da2e8061-374f-4dd7-9d5a-b2df06c6aad0" />
+
+
 
 `SolidWorks` · `SolidWorks Visualize` · `Sheet-metal design` · `Industrial design` · `DFM`
 
