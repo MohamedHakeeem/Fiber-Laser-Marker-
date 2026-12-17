@@ -109,19 +109,7 @@ Sole designer: concept and industrial design, 3D modelling and sheet-metal detai
 - **SolidWorks Visualize**: renders and orbit animation
 - **Excel**: BOM and bend counts from the DXFs
 
-## Repository layout
-
-```
-fiber-laser-marker/
-├── README.md
-├── images/     # renders used in this page
-└── media/      # orbit preview
-```
-
----
 
 <div align="center">
-
-_Designed and modelled by **YOUR NAME**_ · [LinkedIn](#) · [Email](#)
-
+_Designed and modelled by **Mohamed Abd El Hakeem El Said Ali**_ 
 </div>
